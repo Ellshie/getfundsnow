@@ -1,0 +1,20 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.hp-button-view-details {
+  background-color: #3b82f6;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.3s;
+  display: inline-block;
+  text-align: center;
+}
+
+.hp-button-view-details:hover {
+  background-color: #2563eb;
+}
+</style>
+<!-- end Simple Custom CSS and JS -->

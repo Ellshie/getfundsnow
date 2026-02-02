@@ -1,0 +1,15 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Hide HivePress sidebar filter on listing pages */
+aside.hp-page__sidebar,
+form.hp-form--listing-filter,
+form.hp-form--listing-search {
+  display: none !important;
+}
+
+/* Optional: Make the listing area take full width */
+.hp-page__content {
+  width: 100% !important;
+}
+</style>
+<!-- end Simple Custom CSS and JS -->

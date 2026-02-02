@@ -1,0 +1,72 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* === Final "Best For" Styling (Blue Box with Bold Label) === */
+
+.hp-listing__attribute--short-description {
+  white-space: pre-line;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  text-align: left;
+  font-weight: normal;
+  margin-bottom: 10px;
+  display: block;
+  position: relative;
+  padding: 0;
+}
+
+/* Entire "Best For" box */
+.hp-listing__attribute--short-description[data-bestfor]::before {
+  display: block;
+  background-color: #f0f7ff;
+  border-left: 4px solid #0073e6;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  white-space: normal;
+  color: #333;
+
+  /* Compose bold label + normal value */
+  content: "Best For: " attr(data-bestfor);
+  font-weight: normal;
+}
+
+/* Make just the “Best For:” part bold + blue using tricky styling */
+.hp-listing__attribute--short-description[data-bestfor]::before {
+  content: "";
+  display: block;
+  background-color: #f0f7ff;
+  border-left: 4px solid #0073e6;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  white-space: normal;
+  color: #333;
+  font-weight: normal;
+  position: relative;
+}
+
+/* Inject styled label using pseudo element layering */
+.hp-listing__attribute--short-description[data-bestfor]::after {
+  content: "Best For: ";
+  color: #0073e6;
+  font-weight: 700;
+}
+.hp-listing__attribute--short-description[data-bestfor]::after {
+  content: "Best For: " attr(data-bestfor);
+  display: block;
+  background-color: #f0f7ff;
+  border-left: 4px solid #0073e6;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: normal;
+  color: #333;
+  white-space: normal;
+}
+
+/* Style only the label part (best we can do with CSS alone) */
+.hp-listing__attribute--short-description[data-bestfor]::after {
+  font-weight: normal;
+}
+</style>
+<!-- end Simple Custom CSS and JS -->
